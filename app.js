@@ -10,7 +10,9 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape" && $("#links").class
 const cinema=$("#cinema"), video=cinema.querySelector("video");
 for(const button of all(".watch")){
   button.onclick=()=>{
-    cinema.setAttribute("aria-label",button.getAttribute("aria-label").slice(5));
+    const title=button.querySelector(".cover-title");
+    cinema.classList.toggle("portrait", !title);
+    $("#film-title").textContent=title?.textContent || button.getAttribute("aria-label").replace("Play student testimonial", "Student Story");
     video.poster=button.querySelector("img").src;
     video.src="media/"+button.dataset.clip+".mp4";
     cinema.showModal();

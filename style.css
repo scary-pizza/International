@@ -160,10 +160,28 @@ dialog button{float:right;width:44px;font-size:24px}
 #bhopal .playmark{inset:0;margin:auto}
 .films{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:32px}
 .films button{aspect-ratio:9/16}
-#cinema{padding:0;background:#071426;max-width:94vw;max-height:94dvh;overflow:hidden}
-#cinema::backdrop{background:#03101ede}
-#cinema video{display:block;max-height:90dvh;max-width:94vw;width:auto;height:auto}
-#cinema button{position:absolute;top:10px;right:10px;background:#071426bd;color:white;z-index:1;border-radius:50%;line-height:1}
+body:has(#cinema[open]){overflow:hidden}
+#cinema{
+  width:min(1100px,94vw,calc((94dvh - 72px) * 16 / 9));
+  max-width:96vw;max-height:96dvh;padding:0 6px 6px;
+  background:#fff;color:var(--ink);
+  border:1px solid #fff;box-shadow:0 24px 80px #0008;overflow:hidden
+}
+#cinema.portrait{width:min(494px,94vw,calc((94dvh - 72px) * 9 / 16 + 14px))}
+#cinema::backdrop{background:#03101ed9;backdrop-filter:blur(8px)}
+.film-bar{display:flex;align-items:center;gap:12px;padding:6px 0 6px 12px}
+.film-brand{font-size:13px;font-weight:800;letter-spacing:.1em;color:#174d80;border-right:1px solid #cdd9e5;padding-right:12px}
+#film-title{font-size:clamp(15px,1.2vw,19px);font-weight:600;line-height:1.2}
+#cinema button{display:grid;place-items:center;margin-left:auto;flex:none;height:44px;background:#eef3f8;color:var(--ink);border-radius:50%}
+#cinema button:hover{background:#dce7f1}
+#cinema button:focus-visible{outline:2px solid #174d80;outline-offset:-3px}
+#cinema video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:black;border-radius:10px}
+#cinema.portrait video{aspect-ratio:9/16}
+#cinema video:fullscreen{height:100%;border-radius:0}
+@media(max-width:480px),(max-height:550px){
+ .film-bar{gap:8px;padding:3px 0 3px 6px}
+ .film-brand{display:none}
+}
 #status{overflow-wrap:anywhere}
 @media(max-width:850px){.films{grid-template-columns:repeat(2,1fr);gap:12px}.playmark{width:42px;height:42px;left:8px;bottom:8px}.duration{bottom:12px;right:8px}}
 

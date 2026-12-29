@@ -11,11 +11,11 @@
     <meta property="og:title" content="RNTU International Division">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="preload" href="images/students.webp" as="image">
-    <link rel="stylesheet" href="style.css?v=flow5">
+    <link rel="stylesheet" href="style.css?v=cinema2">
     <script defer src="countries.js"></script>
     <link rel="stylesheet" href="hero.css?v=flow5">
     <script defer src="hero.js"></script>
-    <script defer src="app.js?v=flow3"></script>
+    <script defer src="app.js?v=cinema1"></script>
     <script
         type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollegeOrUniversity", "name": "Rabindranath Tagore University", "address": "Bhopal, Madhya Pradesh, India", "email": "ia@rntu.ac.in", "telephone": "+917566555448"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is RNTU recognised and accredited?", "acceptedAnswer": {"@type": "Answer", "text": "RNTU is recognised by the University Grants Commission (UGC) under Section 2(f) of the UGC Act. Applicable programmes are subject to approvals from relevant regulatory bodies such as AICTE, NCTE, BCI, INC and PCI."}}, {"@type": "Question", "name": "Where is RNTU located?", "acceptedAnswer": {"@type": "Answer", "text": "RNTU is located in Bhopal, the capital city of Madhya Pradesh, India, popularly known as the City of Lakes."}}, {"@type": "Question", "name": "Why should I choose India for higher education?", "acceptedAnswer": {"@type": "Answer", "text": "India offers a wide range of academic programmes, practical learning opportunities, diverse cultural experiences and comparatively affordable education and living costs."}}, {"@type": "Question", "name": "What programmes can international students apply for?", "acceptedAnswer": {"@type": "Answer", "text": "RNTU offers approximately 150 programmes across different disciplines, including certificates, diplomas, bachelor's degrees, master's degrees and university-level qualifications."}}, {"@type": "Question", "name": "Who is eligible to apply for admission?", "acceptedAnswer": {"@type": "Answer", "text": "Eligibility depends on the selected programme and level of study. Students must meet the academic entry requirements and provide evidence of their previous qualifications."}}, {"@type": "Question", "name": "Can students with ZIMSEC, Cambridge or other national qualifications apply?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Students with completed ZIMSEC, Cambridge or equivalent recognised national qualifications may apply. Eligibility is assessed according to the chosen programme's entry requirements."}}, {"@type": "Question", "name": "How do I apply to RNTU?", "acceptedAnswer": {"@type": "Answer", "text": "Students can start their application by contacting the RNTU International Admissions Team on WhatsApp at +91 75665 55448. The team will guide them through programme selection, eligibility and documentation."}}, {"@type": "Question", "name": "Is financial aid available for international students?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Eligible international students may be considered for financial aid. Availability depends on the programme, eligibility criteria and approval. Contact the International Admissions Team to discuss your options."}}, {"@type": "Question", "name": "Where will I live while studying at RNTU?", "acceptedAnswer": {"@type": "Answer", "text": "RNTU facilitates university-approved off-campus accommodation for international students. Facilities may include furnished rooms, kitchen facilities, internet access and security arrangements."}}, {"@type": "Question", "name": "What are the food and living expenses in Bhopal?", "acceptedAnswer": {"@type": "Answer", "text": "An indicative food budget may be approximately US$50 per month for students who prepare their own meals economically. Other expenses include transport, mobile services and personal spending."}}, {"@type": "Question", "name": "Will RNTU guide me through the student visa process?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The university team can guide students on admission documents and the general steps involved in preparing a student visa application. The final visa decision rests with the relevant Indian authorities."}}]}]}</script>
 <link rel="stylesheet" href="campus.css?v=lake">
@@ -369,8 +369,18 @@
         <form method="dialog"><button aria-label="Close">×</button></form>
         <div id="notice"></div>
     </dialog>
-    <dialog id="cinema" aria-label="Video player"><button aria-label="Close video">×</button><video controls playsinline
-            preload="none"></video></dialog>
+    <dialog id="cinema" aria-labelledby="film-title">
+        <div class="film-bar">
+            <span class="film-brand">RNTU</span>
+            <strong id="film-title"></strong>
+            <button type="button" aria-label="Close video">
+                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 6l12 12M6 18L18 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <video controls playsinline preload="none"></video>
+    </dialog>
 <dialog id="photos" aria-label="Campus photo viewer">
 <div class="photo-tools"><span aria-live="polite"></span><button aria-label="Close photo">×</button></div>
 <img alt=""><div class="photo-controls"><button aria-label="Previous photo">←</button><p></p><button aria-label="Next photo">→</button></div>
