@@ -1,0 +1,94 @@
+.recognition.row{display:flex;align-items:center;flex-wrap:wrap;gap:20px 2.4vw;padding:20px 4%}
+.recognition.row>div{max-width:218px;font-size:13px;gap:10px}
+.recognition.row>div img{height:44px}
+.recognition-marks{padding:0 0 0 2vw;margin:0;display:flex;align-items:center;gap:clamp(14px,1.5vw,28px);border-left:1px solid #c6d1df}
+.recognition-marks li{display:grid;justify-items:center;gap:5px;font-size:12px;line-height:1.2;font-weight:600}
+.recognition-marks img{width:40px;height:34px;object-fit:contain}
+.recognition-marks li:last-child img{width:78px}
+#about .playmark{inset:0;margin:auto}
+#about .watch{box-shadow:0 10px 32px #13294814}
+#africa{padding-block:clamp(28px,2.4vw,38px)}
+#africa img{aspect-ratio:1.78;object-position:75% 43%}
+#africa h3{margin-block:12px 16px}
+#innovation .pair>img{object-position:center 42%}
+#innovation .gallery img{object-position:50% 42%}
+#celebrations{background:white;padding-block:var(--pad)}
+#celebrations h2{margin-bottom:26px}
+.event-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.event-grid button{display:block;position:relative;padding:0;overflow:hidden;border-radius:15px;aspect-ratio:1;width:100%;background:var(--grey);cursor:zoom-in}
+.event-grid img{width:100%;height:100%;object-fit:cover;transition:transform .35s;object-position:center 42%}
+.event-grid button:hover img{transform:scale(1.055)}
+.event-grid span{position:absolute;bottom:12px;right:12px;color:white;background:#081f40dc;padding:6px 14px;border-radius:25px}
+#photos{width:fit-content;max-width:96vw;max-height:96dvh;overflow:auto;background:#071c36;color:white;padding:0;border:0;border-radius:14px}
+#photos::backdrop{background:#031123e8}
+body:has(#photos[open]){overflow:hidden}
+#photos img{width:100%;height:auto;max-height:calc(94dvh - 130px);object-fit:contain;touch-action:pan-y pinch-zoom}
+#photos .photo-tools,#photos .photo-controls{display:flex;align-items:center;justify-content:space-between;padding:4px 10px;gap:10px}
+#photos .photo-tools{padding-left:18px;font-variant-numeric:tabular-nums}
+#photos button{color:white;width:44px;height:44px;flex:none;float:none;font-size:25px;border-radius:50%}
+#photos button:hover{background:#ffffff21}
+#photos p{color:white;margin:0;text-align:center;font-size:15px}
+#students{background:var(--grey)}
+#faq{background:white}
+#faq .answers{display:block}
+#faq .wrap{max-width:960px}
+@media(max-width:1230px){
+ .recognition-marks{width:100%;justify-content:center;border:0;padding:12px 0 0;border-top:1px solid #ccd6de;gap:5vw}
+}
+@media(max-width:800px){
+ .event-grid{grid-template-columns:repeat(3,1fr);gap:10px}
+ .recognition.row>h2{width:100%;text-align:center;justify-content:center}
+ .recognition.row>div{width:45%}
+}
+@media(max-width:600px){
+ .recognition-marks{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+ .recognition-marks li{font-size:10px;white-space:nowrap}
+ .recognition-marks img{width:30px;height:28px}
+ .recognition-marks li:last-child img{width:100%}
+ .event-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .event-grid button{border-radius:10px}
+ #celebrations h2{margin-bottom:18px}
+ #photos p{font-size:13px}
+}
+@media(max-width:359px){.recognition-marks{grid-template-columns:repeat(3,1fr);gap:12px}.recognition-marks li:last-child img{max-width:65px}}
+
+@media(max-width:800px){
+ .recognition.row{padding-block:14px;row-gap:12px}
+ .recognition.row>div{font-size:12px;gap:6px}
+ .recognition.row>div img{height:36px}
+ .recognition-marks{padding-top:10px}
+}
+
+.accreditation{display:flex;align-items:center;gap:22px;padding:20px max(4%,(100% - 1560px)/2);background:white;border-block:1px solid #e1e6ed;color:#102e4b}
+.approval-heading{display:flex;align-items:center;gap:14px;padding-right:26px;border-right:1px solid #d5dde6;flex:none}
+.approval-heading svg{width:37px;height:46px}
+#approval-title{margin:0;font:600 20px/1.22 Nunito,sans-serif;letter-spacing:-.02em;width:145px}
+.logo-window{flex:1;overflow:auto hidden;scrollbar-width:none;mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent)}
+.logo-window::-webkit-scrollbar{display:none}
+.logo-belt,.logo-belt ul,.logo-belt li{display:flex;align-items:center;flex:none}
+.logo-belt{width:max-content}
+.logo-belt ul{list-style:none;margin:0;padding:0}
+.logo-belt li{gap:16px;padding:0 30px;position:relative}
+.logo-belt li:after{content:"";position:absolute;right:0;height:35px;border-right:1px solid #dce3eb}
+.logo-belt img{width:56px;height:56px;object-fit:contain}
+.logo-belt li:nth-child(2) img{width:51px}
+.logo-belt li:first-child img,.logo-belt li:last-child img{width:102px}
+.logo-belt strong,.logo-belt small{display:block}
+.logo-belt strong{font:700 17px/1.25 Nunito,sans-serif;letter-spacing:.015em}
+.logo-belt small{font:400 14px/1.36 Nunito,sans-serif;color:#425570;max-width:195px;text-wrap:balance;margin-top:4px}
+.accreditation button{width:44px;height:44px;flex:none;border:1px solid #ccd7e2;border-radius:50%;color:#102e4b}
+.accreditation button:hover{background:#eef2f6}
+.accreditation button svg{width:18px;height:18px;display:block;margin:auto}
+@media(max-width:850px){
+.accreditation{display:grid;grid-template-columns:1fr 44px;gap:8px;padding:10px 0 18px}
+.approval-heading{margin-left:5vw;padding:0;border:none;gap:10px}
+.approval-heading svg{width:24px;height:32px}
+#approval-title{font-size:18px;width:auto}
+.accreditation button{grid-row:1;grid-column:2;justify-self:end;margin-right:4vw}
+.logo-window{grid-column:1/-1;min-width:0}
+.logo-belt li{padding:0 20px;gap:12px}
+.logo-belt img{width:46px;height:46px}
+.logo-belt li:first-child img,.logo-belt li:last-child img{width:82px}
+.logo-belt small{font-size:13px;max-width:165px}
+.logo-belt strong{font-size:16px}
+}
